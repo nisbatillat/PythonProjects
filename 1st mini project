@@ -1,0 +1,32 @@
+#Students Marks and Grade Calculator
+
+Name = input("Enter students name :")
+Mathematics = int(input("Enter mathematics marks :"))
+English = int(input("Enter english marks :"))
+Physics = int(input("Enter physics marks :"))
+Python = int(input("Enter python marks :"))
+Kannada = int(input("Enter kannada marks :"))
+
+Total = Mathematics + English + Physics + Python + Kannada
+Average = Total / 5
+
+if Average >= 90:
+    Grade = "A"
+elif Average >= 80:
+    Grade = "B" 
+elif Average >= 70:
+    Grade = "C" 
+elif Average >= 60:
+    Grade = "D"
+else:
+    Grade = "F"
+
+    print("Student Name :", Name)
+print("Total Marks :", Total)
+print("Average Marks :", Average)
+print("Grade :", Grade)
+
+if Grade == "F":
+    print("Student has failed the exam.")
+else:
+    print("Student has passed the exam.")
