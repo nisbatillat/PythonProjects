@@ -1,0 +1,23 @@
+#Simple Calculator
+
+a = int(input("Enter a number : "))
+b = int(input("Enter a  number :"))
+
+operators = input("Enter the operator (+ , -, %, *, //,/ **): ")
+
+if operators == "+":
+    print("Addition: ", a + b)
+elif operators == "-":
+    print("Subtraction: ", a - b)
+elif operators == "*":
+    print("Multiplication: ", a * b)
+elif operators == "/":
+    print("Division: ", a / b)
+elif operators == "//":
+    print("Floor Division: ", a // b)
+elif operators == "%":
+    print("Modulus: ", a % b)
+elif operators == "**":
+    print("Exponentiation: ", a ** b)
+else:
+    print("Invalid operator")
